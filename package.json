@@ -1,0 +1,62 @@
+{
+	"name": "choi-hung",
+	"displayName": "Choi Hung Theme",
+	"description": "Choi Hung Theme",
+	"version": "0.0.0",
+	"author": "bentaylorhk (https://github.com/bentaylorhk)",
+	"publisher": "bentaylorhk",
+	"engines": {
+		"vscode": "^1.67.2"
+	},
+	"categories": [
+		"Themes"
+	],
+	"icon": "images/icon.png",
+	"galleryBanner": {
+		"color": "#3c3836",
+		"theme": "dark"
+	},
+	"homepage": "https://github.com/bentaylorhk/choi-hung-vscode",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/bentaylorhk/choi-hung-vscode.git"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Choi Hung Dark",
+				"uiTheme": "vs-dark",
+				"path": "./themes/choi-hung-dark.json"
+			},
+			{
+				"label": "Choi Hung Light",
+				"uiTheme": "vs",
+				"path": "./themes/choi-hung-light.json"
+			}
+		]
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.21.0",
+		"@types/node": "^22.13.7",
+		"@vscode/vsce": "^3.2.2",
+		"eslint": "^9.21.0",
+		"eslint-config-prettier": "^10.0.2",
+		"ovsx": "^0.10.1",
+		"prettier": "3.5.2",
+		"semantic-release": "^25.0.2",
+		"tsx": "^4.19.3",
+		"typescript": "^5.7.3",
+		"typescript-eslint": "^8.25.0"
+	},
+	"private": true,
+	"scripts": {
+		"semantic-release": "semantic-release",
+		"dev": "tsx watch ./src/main.ts",
+		"build": "tsx ./src/main.ts",
+		"type:check": "tsc ./src/*.ts --noEmit",
+		"lint:check": "eslint ./src",
+		"format:check": "prettier ./src --check"
+	},
+	"license": "MIT",
+	"type": "module"
+}

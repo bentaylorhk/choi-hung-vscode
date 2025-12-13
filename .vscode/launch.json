@@ -1,0 +1,14 @@
+{
+    "version": "0.1.0",
+    "configurations": [
+        {
+            "name": "Launch Extension in New Window",
+            "type": "extensionHost",
+            "request": "launch",
+            "internalConsoleOptions": "openOnFirstSessionStart",
+            "stopOnEntry": false,
+            "runtimeExecutable": "${execPath}",
+            "args": ["--extensionDevelopmentPath=${workspaceRoot}"]
+        }
+    ]
+}
